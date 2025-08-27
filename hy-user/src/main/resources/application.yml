@@ -1,0 +1,46 @@
+server:
+  # 为用户服务分配一个端口号
+  port: 6501
+
+spring:
+  application:
+    name: hy-user
+  profiles:
+    active: dev
+  cloud:
+    nacos:
+      server-addr: 117.72.168.93:28848
+      username: hy_nacos
+      password: hy_nacos2051
+  config:
+    import:
+      # 1. 导入当前环境(dev/test/prod)的共享配置
+      - optional:nacos:shared-${spring.profiles.active}.yml
+      # 2. 导入当前服务在当前环境的专属配置
+      - optional:nacos:hy-user-${spring.profiles.active}.yml
+---
+
+# 开发环境 (dev) 配置
+spring:
+  config:
+    activate:
+      on-profile: dev
+  cloud:
+    nacos:
+      discovery:
+        namespace: dev
+      config:
+        namespace: dev
+
+---
+# 生产环境 (prod) 配置
+spring:
+  config:
+    activate:
+      on-profile: prod
+  cloud:
+    nacos:
+      discovery:
+        namespace: prod
+      config:
+        namespace: prod
