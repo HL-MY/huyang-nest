@@ -4,16 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3eeae280-065e-4808-9abb-b88b69fcf354" name="更改" comment="build(hy-auth): 添加 Nacos 配置&#10;&#10;- 在 hy-auth 模块的 target/classes 目录下新增 application.yml 文件&#10;- 添加 Nacos 服务地址、用户名和密码配置&#10;- 配置 Spring Cloud Nacos 的命名空间和配置导入规则&#10;- 在 hy-gateway 模块的 target/classes目录下新增 application.yml 文件- 设置 hy-gateway 模块的 Spring 应用名称为 hy-auth">
-      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/hy/huyangnest/HuyangNestApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/hy/huyangnest/HuyangNestApplicationTests.java" beforeDir="false" />
+    <list default="true" id="3eeae280-065e-4808-9abb-b88b69fcf354" name="更改" comment="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user等&#10;- 配置项目依赖管理，统一版本号&#10;- 添加基础实体类、自动填充处理器等通用功能&#10;- 设置 upstart配置文件结构&#10;- 更新 .gitignore 文件，添加多个 IDE 的忽略项">
+      <change afterPath="$PROJECT_DIR$/hy-common/src/main/java/cn/huyang/common/enums/UserStatusEnum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/core/dto/UserDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/controller/PptController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hy-user/src/main/resources/static/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hy-user/src/main/resources/static/upload-success.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hy-user/src/main/resources/static/viewer.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-common/src/main/java/cn/huyang/common/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-common/src/main/java/cn/huyang/common/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-common/src/main/java/cn/huyang/common/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-common/src/main/java/cn/huyang/common/entity/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/service/IUserService.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/service/IUserService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/service/Impl/UserServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/hy-user/src/main/java/cn/huyang/web/service/Impl/UserServiceImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,6 +32,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="prod" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="RESET_MODE" value="MIXED" />
     <option name="ROOT_SYNC" value="SYNC" />
@@ -56,32 +65,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ApiPost:METDOD_SEND_RECORD:hy-user": "{\"/user/{id}\":[{\"url\":\"http://localhost:8080/user/{id}\",\"header\":[],\"query\":[],\"rest\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户ID\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"Integer\"}],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"Fail to send:http://localhost:8080/user/1\\n\\nConnect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\",\"responseHeader\":{},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":8.0,\"day\":21.0},\"time\":{\"hour\":10.0,\"minute\":51.0,\"second\":48.0,\"nano\":4.32349E7}}},{\"url\":\"http://localhost:6501/user/{id}\",\"header\":[],\"query\":[],\"rest\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户ID\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"Integer\"}],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\",\"responseHeader\":{},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":8.0,\"day\":21.0},\"time\":{\"hour\":10.0,\"minute\":51.0,\"second\":56.0,\"nano\":1.04997E8}}},{\"url\":\"http://localhost:6501/user/{id}\",\"header\":[],\"query\":[],\"rest\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户ID\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"Integer\"}],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\",\"responseHeader\":{},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":8.0,\"day\":21.0},\"time\":{\"hour\":10.0,\"minute\":52.0,\"second\":1.0,\"nano\":3.819438E8}}},{\"url\":\"http://localhost:6501/user/{id}\",\"header\":[],\"query\":[],\"rest\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户ID\",\"is_checked\":1.0,\"not_null\":\"1\",\"field_type\":\"Integer\"}],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\",\"responseHeader\":{},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025.0,\"month\":8.0,\"day\":21.0},\"time\":{\"hour\":10.0,\"minute\":52.0,\"second\":2.0,\"nano\":1.936539E8}}},{\"url\":\"http://localhost:6501/user/{id}\",\"header\":[],\"query\":[],\"rest\":[{\"key\":\"id\",\"value\":\"1\",\"type\":\"Text\",\"description\":\"用户ID\",\"is_checked\":1,\"not_null\":\"1\",\"field_type\":\"Integer\"}],\"cookie\":[],\"body\":{\"mode\":\"none\",\"parameter\":[],\"raw\":\"\",\"raw_para\":[]},\"responseBody\":\"Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\",\"responseHeader\":{},\"responseCookieList\":[],\"selectedItem\":\"GET\",\"time\":{\"date\":{\"year\":2025,\"month\":8,\"day\":21},\"time\":{\"hour\":10,\"minute\":52,\"second\":36,\"nano\":39137200}}}]}",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "android.gradle.sync.needed": "true",
-    "git-widget-placeholder": "master",
-    "jdk.selected.JAVA_MODULE": "21",
-    "last_directory_selection": "D:/Projects/HuyangNest/hy-user/src/main/java/cn/huyang",
-    "last_opened_file_path": "D:/Projects/HuyangNest",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "project.structure.last.edited": "模块",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.47586206",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ApiPost:METDOD_SEND_RECORD:hy-user&quot;: &quot;{\&quot;/user/{id}\&quot;:[{\&quot;url\&quot;:\&quot;http://localhost:8080/user/{id}\&quot;,\&quot;header\&quot;:[],\&quot;query\&quot;:[],\&quot;rest\&quot;:[{\&quot;key\&quot;:\&quot;id\&quot;,\&quot;value\&quot;:\&quot;1\&quot;,\&quot;type\&quot;:\&quot;Text\&quot;,\&quot;description\&quot;:\&quot;用户ID\&quot;,\&quot;is_checked\&quot;:1.0,\&quot;not_null\&quot;:\&quot;1\&quot;,\&quot;field_type\&quot;:\&quot;Integer\&quot;}],\&quot;cookie\&quot;:[],\&quot;body\&quot;:{\&quot;mode\&quot;:\&quot;none\&quot;,\&quot;parameter\&quot;:[],\&quot;raw\&quot;:\&quot;\&quot;,\&quot;raw_para\&quot;:[]},\&quot;responseBody\&quot;:\&quot;Fail to send:http://localhost:8080/user/1\\n\\nConnect to localhost:8080 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\&quot;,\&quot;responseHeader\&quot;:{},\&quot;responseCookieList\&quot;:[],\&quot;selectedItem\&quot;:\&quot;GET\&quot;,\&quot;time\&quot;:{\&quot;date\&quot;:{\&quot;year\&quot;:2025.0,\&quot;month\&quot;:8.0,\&quot;day\&quot;:21.0},\&quot;time\&quot;:{\&quot;hour\&quot;:10.0,\&quot;minute\&quot;:51.0,\&quot;second\&quot;:48.0,\&quot;nano\&quot;:4.32349E7}}},{\&quot;url\&quot;:\&quot;http://localhost:6501/user/{id}\&quot;,\&quot;header\&quot;:[],\&quot;query\&quot;:[],\&quot;rest\&quot;:[{\&quot;key\&quot;:\&quot;id\&quot;,\&quot;value\&quot;:\&quot;1\&quot;,\&quot;type\&quot;:\&quot;Text\&quot;,\&quot;description\&quot;:\&quot;用户ID\&quot;,\&quot;is_checked\&quot;:1.0,\&quot;not_null\&quot;:\&quot;1\&quot;,\&quot;field_type\&quot;:\&quot;Integer\&quot;}],\&quot;cookie\&quot;:[],\&quot;body\&quot;:{\&quot;mode\&quot;:\&quot;none\&quot;,\&quot;parameter\&quot;:[],\&quot;raw\&quot;:\&quot;\&quot;,\&quot;raw_para\&quot;:[]},\&quot;responseBody\&quot;:\&quot;Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\&quot;,\&quot;responseHeader\&quot;:{},\&quot;responseCookieList\&quot;:[],\&quot;selectedItem\&quot;:\&quot;GET\&quot;,\&quot;time\&quot;:{\&quot;date\&quot;:{\&quot;year\&quot;:2025.0,\&quot;month\&quot;:8.0,\&quot;day\&quot;:21.0},\&quot;time\&quot;:{\&quot;hour\&quot;:10.0,\&quot;minute\&quot;:51.0,\&quot;second\&quot;:56.0,\&quot;nano\&quot;:1.04997E8}}},{\&quot;url\&quot;:\&quot;http://localhost:6501/user/{id}\&quot;,\&quot;header\&quot;:[],\&quot;query\&quot;:[],\&quot;rest\&quot;:[{\&quot;key\&quot;:\&quot;id\&quot;,\&quot;value\&quot;:\&quot;1\&quot;,\&quot;type\&quot;:\&quot;Text\&quot;,\&quot;description\&quot;:\&quot;用户ID\&quot;,\&quot;is_checked\&quot;:1.0,\&quot;not_null\&quot;:\&quot;1\&quot;,\&quot;field_type\&quot;:\&quot;Integer\&quot;}],\&quot;cookie\&quot;:[],\&quot;body\&quot;:{\&quot;mode\&quot;:\&quot;none\&quot;,\&quot;parameter\&quot;:[],\&quot;raw\&quot;:\&quot;\&quot;,\&quot;raw_para\&quot;:[]},\&quot;responseBody\&quot;:\&quot;Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\&quot;,\&quot;responseHeader\&quot;:{},\&quot;responseCookieList\&quot;:[],\&quot;selectedItem\&quot;:\&quot;GET\&quot;,\&quot;time\&quot;:{\&quot;date\&quot;:{\&quot;year\&quot;:2025.0,\&quot;month\&quot;:8.0,\&quot;day\&quot;:21.0},\&quot;time\&quot;:{\&quot;hour\&quot;:10.0,\&quot;minute\&quot;:52.0,\&quot;second\&quot;:1.0,\&quot;nano\&quot;:3.819438E8}}},{\&quot;url\&quot;:\&quot;http://localhost:6501/user/{id}\&quot;,\&quot;header\&quot;:[],\&quot;query\&quot;:[],\&quot;rest\&quot;:[{\&quot;key\&quot;:\&quot;id\&quot;,\&quot;value\&quot;:\&quot;1\&quot;,\&quot;type\&quot;:\&quot;Text\&quot;,\&quot;description\&quot;:\&quot;用户ID\&quot;,\&quot;is_checked\&quot;:1.0,\&quot;not_null\&quot;:\&quot;1\&quot;,\&quot;field_type\&quot;:\&quot;Integer\&quot;}],\&quot;cookie\&quot;:[],\&quot;body\&quot;:{\&quot;mode\&quot;:\&quot;none\&quot;,\&quot;parameter\&quot;:[],\&quot;raw\&quot;:\&quot;\&quot;,\&quot;raw_para\&quot;:[]},\&quot;responseBody\&quot;:\&quot;Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\&quot;,\&quot;responseHeader\&quot;:{},\&quot;responseCookieList\&quot;:[],\&quot;selectedItem\&quot;:\&quot;GET\&quot;,\&quot;time\&quot;:{\&quot;date\&quot;:{\&quot;year\&quot;:2025.0,\&quot;month\&quot;:8.0,\&quot;day\&quot;:21.0},\&quot;time\&quot;:{\&quot;hour\&quot;:10.0,\&quot;minute\&quot;:52.0,\&quot;second\&quot;:2.0,\&quot;nano\&quot;:1.936539E8}}},{\&quot;url\&quot;:\&quot;http://localhost:6501/user/{id}\&quot;,\&quot;header\&quot;:[],\&quot;query\&quot;:[],\&quot;rest\&quot;:[{\&quot;key\&quot;:\&quot;id\&quot;,\&quot;value\&quot;:\&quot;1\&quot;,\&quot;type\&quot;:\&quot;Text\&quot;,\&quot;description\&quot;:\&quot;用户ID\&quot;,\&quot;is_checked\&quot;:1,\&quot;not_null\&quot;:\&quot;1\&quot;,\&quot;field_type\&quot;:\&quot;Integer\&quot;}],\&quot;cookie\&quot;:[],\&quot;body\&quot;:{\&quot;mode\&quot;:\&quot;none\&quot;,\&quot;parameter\&quot;:[],\&quot;raw\&quot;:\&quot;\&quot;,\&quot;raw_para\&quot;:[]},\&quot;responseBody\&quot;:\&quot;Fail to send:http://localhost:6501/user/1\\n\\nConnect to localhost:6501 [localhost/127.0.0.1, localhost/0:0:0:0:0:0:0:1] failed: Connection refused: connect\&quot;,\&quot;responseHeader\&quot;:{},\&quot;responseCookieList\&quot;:[],\&quot;selectedItem\&quot;:\&quot;GET\&quot;,\&quot;time\&quot;:{\&quot;date\&quot;:{\&quot;year\&quot;:2025,\&quot;month\&quot;:8,\&quot;day\&quot;:21},\&quot;time\&quot;:{\&quot;hour\&quot;:10,\&quot;minute\&quot;:52,\&quot;second\&quot;:36,\&quot;nano\&quot;:39137200}}}]}&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;android.gradle.sync.needed&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;21&quot;,
+    &quot;last_directory_selection&quot;: &quot;D:/Projects/HuyangNest/hy-user/src/main/java/cn/huyang&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Projects/HuyangNest&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;模块&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.47586206&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\Projects\HuyangNest\hy-user\src\main\resources" />
@@ -174,6 +183,9 @@
       <workItem from="1755831208215" duration="2872000" />
       <workItem from="1756274414626" duration="218000" />
       <workItem from="1756274657243" duration="215000" />
+      <workItem from="1756274880972" duration="3969000" />
+      <workItem from="1756435446157" duration="5456000" />
+      <workItem from="1756709071053" duration="3390000" />
     </task>
     <task id="LOCAL-00001" summary="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user、hy-doc、hy-ai、hy-demo&#10;- 配置 Spring Boot、Spring Cloud、Nacos、MyBatis Plus 等依赖&#10;- 添加基础实体类、自动填充处理器、分页插件等公共配置&#10;- 设置 IDEA、Eclipse等开发工具的忽略文件">
       <option name="closed" value="true" />
@@ -191,7 +203,15 @@
       <option name="project" value="LOCAL" />
       <updated>1755831372652</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user等&#10;- 配置项目依赖管理，统一版本号&#10;- 添加基础实体类、自动填充处理器等通用功能&#10;- 设置 upstart配置文件结构&#10;- 更新 .gitignore 文件，添加多个 IDE 的忽略项">
+      <option name="closed" value="true" />
+      <created>1756274941413</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1756274941413</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -216,6 +236,7 @@
     </ignored-roots>
     <MESSAGE value="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user、hy-doc、hy-ai、hy-demo&#10;- 配置 Spring Boot、Spring Cloud、Nacos、MyBatis Plus 等依赖&#10;- 添加基础实体类、自动填充处理器、分页插件等公共配置&#10;- 设置 IDEA、Eclipse等开发工具的忽略文件" />
     <MESSAGE value="build(hy-auth): 添加 Nacos 配置&#10;&#10;- 在 hy-auth 模块的 target/classes 目录下新增 application.yml 文件&#10;- 添加 Nacos 服务地址、用户名和密码配置&#10;- 配置 Spring Cloud Nacos 的命名空间和配置导入规则&#10;- 在 hy-gateway 模块的 target/classes目录下新增 application.yml 文件- 设置 hy-gateway 模块的 Spring 应用名称为 hy-auth" />
-    <option name="LAST_COMMIT_MESSAGE" value="build(hy-auth): 添加 Nacos 配置&#10;&#10;- 在 hy-auth 模块的 target/classes 目录下新增 application.yml 文件&#10;- 添加 Nacos 服务地址、用户名和密码配置&#10;- 配置 Spring Cloud Nacos 的命名空间和配置导入规则&#10;- 在 hy-gateway 模块的 target/classes目录下新增 application.yml 文件- 设置 hy-gateway 模块的 Spring 应用名称为 hy-auth" />
+    <MESSAGE value="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user等&#10;- 配置项目依赖管理，统一版本号&#10;- 添加基础实体类、自动填充处理器等通用功能&#10;- 设置 upstart配置文件结构&#10;- 更新 .gitignore 文件，添加多个 IDE 的忽略项" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: 初始化 HuyangNest 项目&#10;&#10;- 新增多个子模块：hy-common、hy-gateway、hy-auth、hy-user等&#10;- 配置项目依赖管理，统一版本号&#10;- 添加基础实体类、自动填充处理器等通用功能&#10;- 设置 upstart配置文件结构&#10;- 更新 .gitignore 文件，添加多个 IDE 的忽略项" />
   </component>
 </project>
