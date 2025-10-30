@@ -1,6 +1,7 @@
-package cn.huyang.common.vo;
+package cn.huyang.common.core.domain;
 
-import cn.huyang.common.constant.HttpStatus;
+// 导入 Spring 框架的标准 HttpStatus
+import org.springframework.http.HttpStatus;
 
 import java.io.Serializable;
 
@@ -13,11 +14,11 @@ public class R<T> implements Serializable
 {
     private static final long serialVersionUID = 1L;
 
-    /** 成功 */
-    public static final int SUCCESS = HttpStatus.SUCCESS;
+    /** 成功 (使用 Spring 的标准 200) */
+    public static final int SUCCESS = HttpStatus.OK.value();
 
-    /** 失败 */
-    public static final int FAIL = HttpStatus.ERROR;
+    /** 失败 (使用 Spring 的标准 500) */
+    public static final int FAIL = HttpStatus.INTERNAL_SERVER_ERROR.value();
 
     private int code;
 

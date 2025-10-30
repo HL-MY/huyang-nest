@@ -1,5 +1,6 @@
-package cn.huyang.common.entity;
+package cn.huyang.core.entity;
 
+import cn.huyang.common.core.domain.BaseEntity;
 import cn.huyang.common.enums.UserStatusEnum;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;

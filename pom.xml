@@ -17,7 +17,7 @@
         <module>hy-auth</module>
         <module>hy-user</module>
         <module>hy-doc</module>
-        <module>hy-ai</module>
+        <module>hy-llm</module>
         <module>hy-demo</module>
     </modules>
 
@@ -36,6 +36,9 @@
         <mysql.version>8.2.0</mysql.version>
         <mybatis-plus.version>3.5.6</mybatis-plus.version>
         <lombok.version>1.18.32</lombok.version>
+        <fastjson2.version>2.0.43</fastjson2.version>
+        <commons-lang3.version>3.12.0</commons-lang3.version>
+        <jjwt.version>0.11.5</jjwt.version>
         <springdoc.version>2.5.0</springdoc.version>
     </properties>
 
@@ -122,6 +125,39 @@
                 <groupId>org.projectlombok</groupId>
                 <artifactId>lombok</artifactId>
                 <version>${lombok.version}</version>
+            </dependency>
+
+            <!-- FastJSON2 -->
+            <dependency>
+                <groupId>com.alibaba.fastjson2</groupId>
+                <artifactId>fastjson2</artifactId>
+                <version>${fastjson2.version}</version>
+            </dependency>
+
+            <!-- Apache Commons -->
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-lang3</artifactId>
+                <version>${commons-lang3.version}</version>
+            </dependency>
+
+            <!-- JJWT -->
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-api</artifactId>
+                <version>${jjwt.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-impl</artifactId>
+                <version>${jjwt.version}</version>
+                <scope>runtime</scope>
+            </dependency>
+            <dependency>
+                <groupId>io.jsonwebtoken</groupId>
+                <artifactId>jjwt-jackson</artifactId>
+                <version>${jjwt.version}</version>
+                <scope>runtime</scope>
             </dependency>
 
             <!-- Spring Boot Test（已包含 JUnit5） -->

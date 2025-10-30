@@ -13,7 +13,7 @@
     </parent>
 
     <!-- 模块坐标 -->
-    <artifactId>hy-ai</artifactId>
+    <artifactId>hy-llm</artifactId>
     <packaging>jar</packaging>
 
     <dependencies>

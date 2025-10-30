@@ -1,4 +1,4 @@
-package cn.huyang.common.entity;
+package cn.huyang.common.core.domain;
 
 import com.baomidou.mybatisplus.annotation.FieldFill;
 import com.baomidou.mybatisplus.annotation.TableField;
